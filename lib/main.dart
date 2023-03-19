@@ -49,7 +49,7 @@ class _MyHomePageState extends State<MyHomePage> {
           },
         ),
       )
-      ..loadRequest(Uri.parse('https://sodent.ro'));
+      ..loadRequest(Uri.parse('https://sodent.ro/login'));
 
     return WebViewWidget(
       controller: controller,
