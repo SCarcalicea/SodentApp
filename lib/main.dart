@@ -69,20 +69,6 @@ class _MyHomePageState extends State<MyHomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        appBar: AppBar(
-            title: const Text('Sodent'),
-            leading: IconButton(
-              icon: const Icon(Icons.arrow_back),
-              onPressed: () async {
-                if (await controller.canGoBack()) {
-                  controller.goBack();
-                } else {
-                  debugPrint('No history available');
-                  return;
-                }
-              },
-            )
-        ),
       body: WebViewWidget(
         controller: controller,
       )
