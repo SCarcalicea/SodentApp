@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:sodent_mobile_app/splash_page.dart';
+
+import 'home_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -16,7 +17,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
-      home: SplashScreen(),
+      home: MyHomePage(),
     );
   }
 }
