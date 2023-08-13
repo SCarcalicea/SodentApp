@@ -16,7 +16,6 @@ _launchURL(String url) async {
 }
 
 class _MyHomePageState extends State<MyHomePage> {
-
   WebViewController controller = WebViewController()
     ..setJavaScriptMode(JavaScriptMode.unrestricted)
     ..canGoBack()
@@ -31,7 +30,6 @@ class _MyHomePageState extends State<MyHomePage> {
           onPageFinished: (String url) {},
           onWebResourceError: (WebResourceError error) {},
           onNavigationRequest: (NavigationRequest request) async {
-
             if (request.url.startsWith('https://wa.me/')) {
               print('blocking navigation to $request}');
               await _launchURL(request.url);
@@ -44,17 +42,12 @@ class _MyHomePageState extends State<MyHomePage> {
 
             print('allowing navigation to $request');
             return NavigationDecision.navigate;
-          }
-      ),
+          }),
     )
     ..loadRequest(Uri.parse('https://sodent.ro/login'));
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-        body: WebViewWidget(
-          controller: controller,
-        )
-    );
+    return Scaffold(body: SafeArea(child: WebViewWidget(controller: controller)));
   }
 }
