@@ -6,5 +6,8 @@ Sodent mobile wrapper of current website.
 
 Tested on Android 8 and Android 13. Should be working on any version in between.
 
-## TODO
-- Deploy the app on playstore on the test env.
+###
+
+Deploy using client`s developer account. Current version is 1.
+
+
